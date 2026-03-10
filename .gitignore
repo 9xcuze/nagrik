@@ -1,0 +1,33 @@
+# Environment files - NEVER commit these
+.env
+.env.local
+.env.production
+.env.development
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+.expo/
+
+# Uploads & temp files
+/tmp/nagrik-uploads/
+/tmp/whisper-output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Firebase
+google-services.json
+GoogleService-Info.plist

@@ -1,0 +1,14 @@
+{
+  "name": "nagrik-app",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo run dev"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  },
+  "overrides": {
+    "react-native": "0.81.4"
+  }
+}
